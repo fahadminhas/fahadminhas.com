@@ -1,0 +1,27 @@
+[
+    {
+        "id": "faa-drone-001",
+        "title": "Commercial Drone Registration",
+        "text": "All drones used for commercial purposes under Part 107 must be registered with the FAA. The registration costs $5 and is valid for three years. The registration number must be visibly marked on the exterior of the drone."
+    },
+    {
+        "id": "faa-drone-002",
+        "title": "Maximum Altitude and Speed",
+        "text": "Commercial drone pilots are restricted to flying at a maximum altitude of 400 feet above ground level (AGL). If flying within a 400-foot radius of a structure, the drone may fly 400 feet above the structure's uppermost limit. The maximum ground speed allowed is 100 mph (87 knots)."
+    },
+    {
+        "id": "faa-drone-003",
+        "title": "Visual Line of Sight (VLOS)",
+        "text": "The drone must remain within the remote pilot in command's visual line of sight at all times. First-person view (FPV) cameras do not satisfy this requirement; the pilot must be able to see the aircraft with their own eyes, unassisted by anything other than corrective lenses."
+    },
+    {
+        "id": "faa-drone-004",
+        "title": "Flying Over People",
+        "text": "Operations over human beings are strictly prohibited unless the drone qualifies under newly established categories (Category 1-4) regarding weight, kinetic energy limits, and exposed rotating parts, or if the people are directly participating in the operation or under a covered structure."
+    },
+    {
+        "id": "faa-drone-005",
+        "title": "Airspace Restrictions",
+        "text": "Operations in Class G airspace are allowed without air traffic control (ATC) authorization. Operations in Class B, C, D, and surface area E airspace require prior authorization through the LAANC system or DroneZone."
+    }
+]

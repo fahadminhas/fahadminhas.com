@@ -1,0 +1,10 @@
+name = "eb2-niw-portfolio"
+pages_build_output_dir = "out"
+compatibility_date = "2024-03-20"
+
+[ai]
+binding = "AI"
+
+[[vectorize]]
+binding = "VECTORIZE"
+index_name = "civic-rag-index"
