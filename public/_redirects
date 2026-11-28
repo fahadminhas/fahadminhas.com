@@ -1,0 +1,5 @@
+/knowledge            /notes                 301
+/knowledge/*          /notes/:splat          301
+/infrastructure       /projects/civicrag     301
+/use-cases            /projects              301
+/playground           /notes                 301
